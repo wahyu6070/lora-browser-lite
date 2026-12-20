@@ -21,6 +21,9 @@ This repository only hosts **release APKs**. Get the latest version from
   - **download from a pasted link** — direct files download right away (PixelDrain and
     BuzzHeavier share pages are resolved to the file); web pages open in a new tab
   - **choose where downloads go**: internal storage, an SD card or a USB OTG drive
+  - copes with hosts that limit connections (e.g. GoFile), checks free space first, and
+    tells you why a download failed
+  - tap a downloaded APK to install it
 - **Storage & network at a glance** on the Downloads page — usage of every storage volume
   and live download / upload speed
 - **Ad & tracker blocker** (can be turned off) — blocks ad domains and hides the empty
@@ -34,7 +37,8 @@ This repository only hosts **release APKs**. Get the latest version from
   hidden from history
 - Search with Google, Bing, DuckDuckGo or Yandex, with suggestions from your bookmarks and
   history as you type (nothing leaves the device)
-- User-agent switcher, desktop mode, find in page, view source, translate
+- **View source** with line numbers, line wrap and HTML colors
+- User-agent switcher, desktop mode, find in page, translate
 - **Per-site camera / microphone / location** permissions, asked only when a site requests them
 - HTTP sign-in (e.g. router admin pages) and an error page with a retry button
 - Classic (bottom bar) or modern (Chrome-style top bar) layout, adjustable UI scale
@@ -60,6 +64,7 @@ This repository only hosts **release APKs**. Get the latest version from
 | Internet, network state | Browsing |
 | Notifications, foreground service | Showing downloads and keeping them running |
 | Storage (Android 10 and older only) | Saving downloads to the Download folder |
+| Install unknown apps | Installing an APK you downloaded — only when you open one |
 | Camera, microphone, location | Only asked when a website requests them |
 
 Lora does not use "All files access", ships no trackers, and never sends your browsing history
